@@ -19,7 +19,8 @@ services:
       retries: 20
 
   app:
-    build: .
+    image: ghcr.io/gprabhat/signudoc:latest
+    pull_policy: always
     restart: unless-stopped
     depends_on:
       db:
